@@ -42,3 +42,8 @@ next-env.d.ts
 /stories
 .env
 *.sql
+
+# Claude
+.claude/skills/dawn-idea
+.claude/skills/dawn-narration
+.claude/skills/dawn-video-review
